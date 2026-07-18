@@ -1,0 +1,93 @@
+.player-form {
+  max-width: 500px;
+  margin: 2rem auto;
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.player-form h2 {
+  margin-top: 0;
+}
+
+.form-error {
+  color: #bc4749;
+  font-weight: 600;
+}
+
+.player-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.player-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.player-form input {
+  padding: 0.6rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  font-weight: normal;
+}
+
+.attribute-group p {
+  margin: 0 0 0.5rem 0;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.button-row {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.button-row button {
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  border: 1px solid #1b4332;
+  background: white;
+  color: #1b4332;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.button-row button.selected {
+  background: #1b4332;
+  color: white;
+}
+
+.btn-primary {
+  padding: 0.75rem;
+  border-radius: 8px;
+  border: none;
+  background: #1b4332;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-danger {
+  padding: 0.75rem;
+  border-radius: 8px;
+  border: none;
+  background: #bc4749;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 1rem;
+}

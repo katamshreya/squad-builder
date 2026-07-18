@@ -1,0 +1,13 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4f9f6;
+}
+
+.page-content {
+  min-height: calc(100vh - 60px);
+}

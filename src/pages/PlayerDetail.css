@@ -1,0 +1,64 @@
+.player-detail {
+  max-width: 700px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 1rem;
+  color: #1b4332;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.jersey-number-large {
+  display: block;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #1b4332;
+  margin-bottom: 1.5rem;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.detail-card {
+  background: white;
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.detail-card h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.85rem;
+  color: #666;
+  text-transform: uppercase;
+}
+
+.detail-card p {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.edit-link {
+  display: inline-block;
+  text-decoration: none;
+  padding: 0.75rem 1.5rem;
+}
+
+.status {
+  padding: 3rem;
+  text-align: center;
+  font-size: 1.2rem;
+}
+
+.status.error {
+  color: #bc4749;
+}

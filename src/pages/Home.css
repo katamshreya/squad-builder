@@ -1,0 +1,39 @@
+.home {
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+.home h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.home p {
+  color: #555;
+  max-width: 500px;
+  margin: 0 auto 2rem auto;
+}
+
+.home-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.btn-primary,
+.btn-secondary {
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background: #1b4332;
+  color: white;
+}
+
+.btn-secondary {
+  background: #d8f3dc;
+  color: #1b4332;
+}
